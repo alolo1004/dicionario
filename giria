@@ -1,0 +1,37 @@
+print("Olá! Bem-vindo ao Dicionário de Gírias da Internet 😎")
+print("Digite uma palavra em LETRAS MAIÚSCULAS para descobrir o significado.\n")
+
+meme_dict = {
+    "CRINGE": "Algo vergonhoso ou constrangedor",
+    "STALKEAR": "Investigar a vida de alguém online",
+    "VDD": "Abreviação da palavra 'verdade'",
+    "BISCOITAR": "Postar algo apenas para chamar atenção",
+    "HATER": "Pessoa que está constantemente criticando os outros",
+    "VLW": "Abreviação da palavra 'valeu'",
+
+    "TOP": "Algo muito bom ou muito legal",
+    "MITAR": "Fazer algo muito incrível ou impressionante",
+    "FLOPAR": "Quando algo não faz sucesso",
+    "SHIPPAR": "Torcer para duas pessoas ficarem juntas",
+    "GADO": "Pessoa que faz tudo por alguém que gosta",
+    "LACRAR": "Arrasar ou dizer algo muito impactante",
+    "TANKAR": "Conseguir aguentar algo (geralmente algo engraçado)",
+    "POV": "Significa 'ponto de vista' em um vídeo ou meme",
+    "NPC": "Pessoa que parece agir como personagem de jogo",
+    "SUS": "Suspeito (popular no jogo Among Us)",
+    "BUGADO": "Algo que não está funcionando direito",
+    "FOMO": "Medo de ficar de fora de algo",
+    "DEU RUIM": "Algo deu errado"
+}
+
+# Perguntar 5 palavras
+for i in range(5):
+
+    word = input("Digite uma gíria que você não entende: ").upper()
+
+    if word in meme_dict:
+        print("Significado:", meme_dict[word])
+    else:
+        print("Essa palavra não está no dicionário.")
+
+    print()
